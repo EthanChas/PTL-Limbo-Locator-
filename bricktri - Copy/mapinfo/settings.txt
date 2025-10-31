@@ -1,0 +1,10 @@
+# Map Position Tracker Settings
+# Adjust these values to match your screen capture area
+
+# Capture region for coordinate text (x, y, z)
+# top: pixels from top of screen
+# left: pixels from left of screen
+# width: capture width in pixels
+# height: capture height in pixels
+
+CAPTURE_REGION = {"top": 102, "left": 142, "width": 200, "height": 20}
