@@ -1,0 +1,3 @@
+# Map Position Tracker Settings
+
+CAPTURE_REGION = {"top": 96, "left": 130, "width": 240, "height": 30}
